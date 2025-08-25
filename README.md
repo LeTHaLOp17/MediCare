@@ -28,5 +28,3 @@ MediCare is an Android application under development that aims to provide a comp
 ## Contributing  
 Contributions and feedback are welcome. Please fork the repository and create pull requests. Report issues and suggestions through GitHub Issues.  
 If you want a more detailed README or additional sections such as screenshots, roadmap, or instructions for contributors, feel free to ask!
-
-[1](https://github.com/LeTHaLOp17/MediCare)
